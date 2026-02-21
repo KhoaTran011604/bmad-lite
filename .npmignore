@@ -1,0 +1,21 @@
+# Source originals (shipped via templates/)
+.bmad-lite/
+.claude/
+
+# Development
+.git/
+.github/
+node_modules/
+.claude/plans/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+.env
